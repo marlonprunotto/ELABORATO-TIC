@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Gioia</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f6d365, #fda085);
+      font-family: Arial, sans-serif;
+      color: #222;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 18px;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 24px;
+    }
+
+    video {
+      width: 100%;
+      max-height: 70vh;
+      border-radius: 18px;
+      background: #000;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #222;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .button:hover {
+      transform: scale(1.04);
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Video Gioia</h1>
+    <p>Clicca play per guardare il video.</p>
+
+    <video controls playsinline preload="metadata">
+      <source src="Gioia.mp4" type="video/mp4" />
+      Il tuo browser non supporta la riproduzione video.
+    </video>
+
+    <br />
+    <a class="button" href="Gioia.mp4" target="_blank">Apri il video</a>
+  </main>
+</body>
+</html>
